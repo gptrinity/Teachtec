@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 150" width="330" height="150" role="img" aria-label="Teach Tec">
+  <text x="6" y="58" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="900" font-style="italic" fill="#1A2F7A" letter-spacing="1">TEACH</text>
+  <path d="M8 84 C 70 66, 150 64, 215 84 C 265 100, 300 112, 322 106" stroke="#E23B2E" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M8 96 C 70 78, 150 76, 215 96 C 265 112, 300 124, 322 118" stroke="#F5C518" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M8 108 C 70 90, 150 88, 215 108 C 265 124, 300 136, 322 130" stroke="#1A2F7A" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <text x="196" y="148" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="900" font-style="italic" fill="#E23B2E" letter-spacing="1">TEC</text>
+</svg>
